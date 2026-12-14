@@ -8,7 +8,7 @@ I turn business problems into working SaaS products: requirements, integrations 
 ## Projects
 
 - **[MyHub](https://sousalan.github.io/portfolio/myhub.html) (Featured):** consolidated financial dashboards across my SaaS products and currencies, with Stripe, AWS, MongoDB Atlas, Bank of Canada and GA4 integrations, alerts and an audit log. In production (internal).
-- **[MyGym](https://sousalan.github.io/portfolio/mygym.html):** students, classes, attendance and payments for gyms and martial arts academies in Canada and Brazil. In production.
+- **[MyGym](https://sousalan.github.io/portfolio/mygym.html):** students, classes, attendance and payments for gyms and martial arts academies in Canada and Brazil. In production; iOS and Android apps on the App Store and Google Play (Brazil and Canada).
 - **[My Agenda](https://sousalan.github.io/portfolio/my-agenda.html):** scheduling, billing and the monthly accountant hand-off for clinics and independent professionals in Brazil. In production; iOS app on the App Store (Brazil).
 
 Source code is private. Each project page on my portfolio shows the business problem, a high-level architecture, demo screenshots and the problems I solved.
